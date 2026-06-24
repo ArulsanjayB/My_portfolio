@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Arulsanjay B. | Software Engineer & AI Enthusiast</title>
+    <meta name="title" content="Arulsanjay B. | Software Engineer & AI Enthusiast">
+    <meta name="description"
+        content="Portfolio of Arulsanjay B. — Aspiring Software Engineer specializing in AI & Machine Learning. B.Tech CSE(AI) at Mar Baselios College of Engineering and Technology.">
+    <meta name="keywords"
+        content="Arulsanjay B, Software Engineer, AI, Machine Learning, Flutter, Full Stack, Portfolio">
+    <meta name="author" content="Arulsanjay B.">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Arulsanjay B. | Software Engineer & AI Enthusiast">
+    <meta property="og:description"
+        content="Aspiring Software Engineer with passion for AI, ML, and building impactful tech.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor">
+        <div class="cursor-ring"></div>
+        <div class="cursor-dot"></div>
+    </div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- ========== NAVIGATION ========== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active" data-section="home">Home</a>
+                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                <a href="#education" class="nav-link" data-section="education">Journey</a>
+                <a href="#beyond" class="nav-link" data-section="beyond">Beyond Code</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </div>
+            <button class="hamburger" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-greeting">Hi, I'm</div>
+                <h1 class="hero-name">Arulsanjay <span class="gradient">B.</span></h1>
+                <div class="hero-typewriter">
+                    <span id="typewriterText"></span><span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-desc">
+                    Software Engineer & AI Enthusiast. Dedicated builder passionate about creating impactful digital
+                    systems with technical precision and sporting resilience.
+                </p>
+                <div class="hero-cta">
+                    <a href="#about" class="btn btn-primary">
+                        <span>Know My Mindset</span>
+                    </a>
+                    <a href="#projects" class="btn btn-secondary">
+                        <span>See My Work</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Animated Graphic for Desktop Visual -->
+            <div class="hero-visual">
+                <div class="avatar-wrapper">
+                    <div class="avatar-circle glass">
+                        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+                            <!-- Outer glowing rings -->
+                            <circle cx="100" cy="100" r="80" stroke="url(#gradient1)" stroke-width="2"
+                                stroke-dasharray="10 5" class="svg-ring-1" />
+                            <circle cx="100" cy="100" r="60" stroke="url(#gradient2)" stroke-width="1.5"
+                                stroke-dasharray="5 5" class="svg-ring-2" />
+                            <!-- Core element -->
+                            <circle cx="100" cy="100" r="25" fill="url(#gradientCore)" class="svg-core" />
+                            <!-- Connected nodes -->
+                            <path d="M100 20 L100 180 M20 100 L180 100 M43 43 L157 157 M43 157 L157 43"
+                                stroke="rgba(0, 229, 255, 0.15)" stroke-width="1" />
+                            <circle cx="100" cy="20" r="6" fill="#00e5ff" />
+                            <circle cx="100" cy="180" r="6" fill="#8b5cf6" />
+                            <circle cx="20" cy="100" r="6" fill="#10b981" />
+                            <circle cx="180" cy="100" r="6" fill="#00e5ff" />
+                            <circle cx="43" cy="43" r="5" fill="#8b5cf6" />
+                            <circle cx="157" cy="157" r="5" fill="#10b981" />
+                            <circle cx="43" cy="157" r="5" fill="#00e5ff" />
+                            <circle cx="157" cy="43" r="5" fill="#8b5cf6" />
+
+                            <defs>
+                                <linearGradient id="gradient1" x1="0" y1="0" x2="200" y2="200"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#00e5ff" />
+                                    <stop offset="100%" stop-color="#8b5cf6" />
+                                </linearGradient>
+                                <linearGradient id="gradient2" x1="200" y1="0" x2="0" y2="200"
+                                    gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#8b5cf6" />
+                                    <stop offset="100%" stop-color="#10b981" />
+                                </linearGradient>
+                                <radialGradient id="gradientCore" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.8" />
+                                    <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+                                </radialGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-ring"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-label">
+                <span class="line"></span>
+                about me
+            </div>
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-intro">
+                        <span class="highlight">"A meaningful life is not found. It is built."</span>
+                    </p>
+                    <p>
+                        I'm Arulsanjay B., a final-year B.Tech CSE (AI) student. I am a builder at heart, driven by a
+                        resilient mindset. Every experience, challenge, and project is an opportunity to learn, adapt,
+                        and construct something of value.
+                    </p>
+                    <p>
+                        I believe that career and life are filled with ups and downs, but the key is resilience. I
+                        always bounce back stronger, using every setback as a lesson and never thinking of giving up.
+                        This determination fuels my passion for engineering smart systems and mobile products.
+                    </p>
+                    <div class="about-highlight">
+                        "I'm a kind of a guy who have many ups and downs in my career and life, but everytime I will
+                        bounce back stronger and will never think of giving up."
+                    </div>
+                </div>
+                <div class="about-cards">
+                    <div class="info-card">
+                        <div class="icon">🎓</div>
+                        <div class="info-content">
+                            <div class="info-title">Degree</div>
+                            <div class="info-value">B.Tech CSE (AI)</div>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">🏫</div>
+                        <div class="info-content">
+                            <div class="info-title">College</div>
+                            <div class="info-value">Mar Baselios College of Engg. & Tech.</div>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">📅</div>
+                        <div class="info-content">
+                            <div class="info-title">Year</div>
+                            <div class="info-value">Final Year (2022–2026)</div>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">📍</div>
+                        <div class="info-content">
+                            <div class="info-title">Location</div>
+                            <div class="info-value">Trivandrum/India</div>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">✉️</div>
+                        <div class="info-content">
+                            <div class="info-title">Email</div>
+                            <div class="info-value">arulsanjaytnkl@gmail.com</div>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="icon">🔗</div>
+                        <div class="info-content">
+                            <div class="info-title">GitHub</div>
+                            <div class="info-value">github.com/ArulsanjayB</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section skills" id="skills">
+        <div class="container">
+            <div class="section-label">
+                <span class="line"></span>
+                skills
+            </div>
+            <h2 class="section-title">Tech <span>Stack</span></h2>
+
+            <div class="skills-grid">
+                <!-- Group 1: Programming Languages -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M16 18l6-6-6-6M8 6l-6 6 6 6" />
+                        </svg>
+                        Programming Languages
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">Python</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">C</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">SQL</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">Java</span>
+                            <span class="skill-level">Moderate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 2: AI / ML -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg>
+                        AI / Machine Learning
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">NLP</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">TensorFlow</span>
+                            <span class="skill-level">Moderate</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">Scikit-Learn</span>
+                            <span class="skill-level">Moderate</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">OpenCV</span>
+                            <span class="skill-level">Moderate</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">PyTorch</span>
+                            <span class="skill-level">Beginner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Group 3: Web / Mobile / DB -->
+                <div class="skill-category">
+                    <h3 class="skill-category-title">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                        Frameworks & Databases
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">Flutter</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">MongoDB</span>
+                            <span class="skill-level">Advanced</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">React</span>
+                            <span class="skill-level">Moderate</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">Node.js</span>
+                            <span class="skill-level">Moderate</span>
+                        </div>
+                        <div class="skill-chip">
+                            <span class="skill-chip-name">Git & GitHub</span>
+                            <span class="skill-level">Moderate</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section projects" id="projects">
+        <div class="container">
+            <div class="section-label">
+                <span class="line"></span>
+                projects
+            </div>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+
+            <!-- Category Filter Tabs -->
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="ai">AI & ML</button>
+                <button class="filter-btn" data-filter="web">Full Stack (MERN)</button>
+                <button class="filter-btn" data-filter="mobile">Mobile (Flutter)</button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- Project 1: CivicLens -->
+                <div class="project-card animate-on-scroll" data-category="ai mobile">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-icon">🤖</div>
+                            <a href="https://github.com/ArulsanjayB/Visual_Pollution_Detection" target="_blank"
+                                rel="noopener" class="project-link" aria-label="View on GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <polyline points="15 3 21 3 21 9" />
+                                    <line x1="10" y1="14" x2="21" y2="3" />
+                                </svg>
+                            </a>
+                        </div>
+                        <h3 class="project-title">CivicLens</h3>
+                        <p class="project-desc">
+                            AI-powered Android & iOS app designed to detect visual pollution (potholes, debris,
+                            abandoned vehicles) with GPS logging. Integrates YOLOv8 object detection with Explainable AI
+                            (Grad-CAM, SHAP, LIME, ZooLime Fusion) for transparent decision making.
+                        </p>
+                    </div>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>YOLOv8</span>
+                        <span>Explainable AI</span>
+                        <span>Flutter</span>
+                    </div>
+                </div>
+
+                <!-- Project 2: Pothole Detection -->
+                <div class="project-card animate-on-scroll" data-category="ai">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-icon">🛣️</div>
+                            <a href="https://github.com/ArulsanjayB/Pothole_Detection" target="_blank" rel="noopener"
+                                class="project-link" aria-label="View on GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <polyline points="15 3 21 3 21 9" />
+                                    <line x1="10" y1="14" x2="21" y2="3" />
+                                </svg>
+                            </a>
+                        </div>
+                        <h3 class="project-title">Pothole Detection System</h3>
+                        <p class="project-desc">
+                            A comparative deep learning evaluation pipeline comparing road pothole detection models.
+                            Analyzes and compares YOLO and Faster R-CNN on image datasets for optimal balance between
+                            computation speed and mAP.
+                        </p>
+                    </div>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>YOLO</span>
+                        <span>Faster R-CNN</span>
+                        <span>Jupyter</span>
+                    </div>
+                </div>
+
+                <!-- Project 3: Task Tracker -->
+                <div class="project-card animate-on-scroll" data-category="web">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-icon">📊</div>
+                            <a href="https://github.com/ArulsanjayB/Task_Tracker" target="_blank" rel="noopener"
+                                class="project-link" aria-label="View on GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <polyline points="15 3 21 3 21 9" />
+                                    <line x1="10" y1="14" x2="21" y2="3" />
+                                </svg>
+                            </a>
+                        </div>
+                        <h3 class="project-title">Task Tracker Dashboard</h3>
+                        <p class="project-desc">
+                            A productivity dashboard application featuring user accounts and secure task management.
+                            Tracks deadlines and visualizes task distributions and progress analytics through custom
+                            interactive charts.
+                        </p>
+                    </div>
+                    <div class="project-tags">
+                        <span>React</span>
+                        <span>NodeJS</span>
+                        <span>MongoDB</span>
+                        <span>Material UI</span>
+                        <span>Recharts</span>
+                    </div>
+                </div>
+
+                <!-- Project 4: Flutter App Development -->
+                <div class="project-card animate-on-scroll" data-category="mobile">
+                    <div>
+                        <div class="project-header">
+                            <div class="project-icon">📱</div>
+                            <a href="https://github.com/ArulsanjayB/Flutter-App-Development-ICT" target="_blank"
+                                rel="noopener" class="project-link" aria-label="View on GitHub">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    <polyline points="15 3 21 3 21 9" />
+                                    <line x1="10" y1="14" x2="21" y2="3" />
+                                </svg>
+                            </a>
+                        </div>
+                        <h3 class="project-title">ICT Flutter Showcase App</h3>
+                        <p class="project-desc">
+                            Cross-platform mobile application developed during the ICT Academy Internship. Showcases
+                            multiple UI architectures, interactive navigations, and clean screen transitions.
+                        </p>
+                    </div>
+                    <div class="project-tags">
+                        <span>Flutter</span>
+                        <span>Dart</span>
+                        <span>C++ Component</span>
+                        <span>UI/UX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== JOURNEY / EDUCATION ========== -->
+    <section class="section education" id="education">
+        <div class="container">
+            <div class="section-label">
+                <span class="line"></span>
+                journey
+            </div>
+            <h2 class="section-title">Education & <span>Certifications</span></h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-badge">2022 — 2026</div>
+                    <h3 class="timeline-title">B.Tech in Computer Science & Engineering (AI)</h3>
+                    <p class="timeline-institution">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                            <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        Mar Baselios College of Engineering and Technology, Trivandrum
+                    </p>
+                    <p class="timeline-desc">
+                        Specializing in Artificial Intelligence with comprehensive foundations in machine learning, deep
+                        learning, NLP, computer vision, databases, and full stack frameworks. Actively building
+                        technology to solve urban development challenges.
+                    </p>
+                    <div class="timeline-tags">
+                        <span>AI & ML</span>
+                        <span>Deep Learning</span>
+                        <span>NLP</span>
+                        <span>Full Stack</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications Section -->
+            <div class="certifications-section" id="certifications">
+                <div class="section-label">
+                    <span class="line"></span>
+                    academic credentials
+                </div>
+                <h3 class="subsection-title">Certifications</h3>
+                <div class="certs-grid">
+                    <div class="cert-card">
+                        <div class="cert-icon">🛡️</div>
+                        <div class="cert-content">
+                            <h4 class="cert-title">Cybersecurity and Privacy</h4>
+                            <span class="cert-issuer">NPTEL</span>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">🧠</div>
+                        <div class="cert-content">
+                            <h4 class="cert-title">Cryptography and Neural Network</h4>
+                            <span class="cert-issuer">NPTEL</span>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">🤖</div>
+                        <div class="cert-content">
+                            <h4 class="cert-title">AI: Concepts and Techniques</h4>
+                            <span class="cert-issuer">NPTEL</span>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">📱</div>
+                        <div class="cert-content">
+                            <h4 class="cert-title">Flutter App Development</h4>
+                            <span class="cert-issuer">ICT Academy Internship</span>
+                        </div>
+                    </div>
+                    <div class="cert-card">
+                        <div class="cert-icon">💻</div>
+                        <div class="cert-content">
+                            <h4 class="cert-title">Full Stack Development (MERN)</h4>
+                            <span class="cert-issuer">ICT Academy Internship</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== BEYOND CODE ========== -->
+    <section class="section beyond" id="beyond">
+        <div class="container">
+            <div class="section-label">
+                <span class="line"></span>
+                beyond code
+            </div>
+            <h2 class="section-title">Beyond <span>The Screen</span></h2>
+
+            <div class="beyond-grid">
+                <div class="beyond-text">
+                    <h3>The Sportsman's Mindset</h3>
+                    <p>
+                        My background in sports has profoundly shaped how I write code and build software. I approach
+                        technical problems with a training mindset: if any of my movements or methods are wrong, I
+                        actively work to correct them and adapt my techniques using hard work and discipline.
+                    </p>
+                    <p>
+                        I love playing in pressure situations because it enhances my skills and increases my sense of
+                        responsibility. When in the game, my mind stays entirely focused on the target without
+                        distraction. In both code and sports, I play to win—but only in fair ways, respecting sportsman
+                        spirit, ethics, and clean rules.
+                    </p>
+
+                    <div class="beyond-quote">
+                        <p>Winning to celebrate. Learning to improve.</p>
+                        <span class="author">Sports & Development Ethos</span>
+                    </div>
+                </div>
+
+                <div class="beyond-cards">
+                    <!-- Achievement Card -->
+                    <div class="info-card highlight-card">
+                        <div class="icon">🏸</div>
+                        <div class="info-content">
+                            <div class="info-title" style="color: var(--accent-primary);">District Badminton
+                                Representative</div>
+                            <div class="info-value" style="color: var(--text-primary); margin-top: 4px;">
+                                Represented school for badminton at the district level. A great experience that
+                                instilled strong focus, rapid correction of techniques, and the ability to thrive under
+                                high pressure.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hobbies Grid -->
+                    <div class="beyond-hobbies">
+                        <div class="hobby-card">
+                            <span class="hobby-icon">🏏</span>
+                            <span class="hobby-name">Cricket</span>
+                        </div>
+                        <div class="hobby-card">
+                            <span class="hobby-icon">🏸</span>
+                            <span class="hobby-name">Badminton</span>
+                        </div>
+                        <div class="hobby-card">
+                            <span class="hobby-icon">💡</span>
+                            <span class="hobby-name">Be useful, not impressive</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-label">
+                <span class="line"></span>
+                contact
+            </div>
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="card-icon">✉️</div>
+                            <div>
+                                <div class="card-label">Email</div>
+                                <a href="mailto:arulsanjaytnkl@gmail.com"
+                                    class="card-value link-underline">arulsanjaytnkl@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="card-icon">📍</div>
+                            <div>
+                                <div class="card-label">Location</div>
+                                <p class="card-value">Trivandrum/India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="https://github.com/ArulsanjayB" target="_blank" rel="noopener" class="social-link"
+                            aria-label="GitHub" title="GitHub">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/arulsanjay-b-323933293" target="_blank" rel="noopener"
+                            class="social-link" aria-label="LinkedIn" title="LinkedIn">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/_aru1sanjay_" target="_blank" rel="noopener" class="social-link"
+                            aria-label="Instagram" title="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="formName">Your Name</label>
+                        <input type="text" id="formName" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formEmail">Your Email</label>
+                        <input type="email" id="formEmail" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="formMessage">Your Message</label>
+                        <textarea id="formMessage" name="message" rows="5"
+                            placeholder="Hey Arulsanjay, I'd love to connect..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span>Send Message</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <p class="footer-tagline">Learning today. Building tomorrow.</p>
+                <p class="footer-text">
+                    Designed & Built by <span class="footer-name">Arulsanjay B.</span>
+                </p>
+                <p class="footer-copyright">© 2026 All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>
